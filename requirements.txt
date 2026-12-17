@@ -1,0 +1,3 @@
+# Hiçbir bağımlılık yok.
+# Çünkü ekmek kuyruğu zaten kendi başına yeterince karmaşık.
+# Sadece Python 3 yeter.
